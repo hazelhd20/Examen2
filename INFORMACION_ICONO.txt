@@ -1,0 +1,56 @@
+
+ICONOS PAGINA
+:::::::::::::::::
+
+
+<i class="fas fa-book"></i>  ........ (LIBRO)
+
+<i class="fas fa-award"></i>  .......  (MEDALLA)
+
+<i class="fas fa-sun"></i>   ........   (SOL)
+
+<i class="fas fa-user-shield"></i>  .....   (ESCUDO)
+
+<i class="fas fa-users-cog"></i>  .....   (USUARIOS)
+
+<i class="fas fa-chalkboard-teacher"></i> .....  (MAESTRO)
+
+<i class="fas fa-baby"></i> ..... (CHILDREN)
+
+<i class="fas fa-palette"></i> ......  (PINTURA)
+
+<i class="fas fa-map-marker-alt"></i>  .....   (UBICACION)
+
+<i class="fas fa-phone"></i>  ........   (TELEFONO)
+
+<i class="fas fa-envelope"></i>  ......  (EMAIL)
+
+<i class="fas fa-arrow-circle-up"></i>  ......  (FLECHA ARRIBA)
+
+<i class="fas fa-arrow-right"></i>  ........  (FLECHA DERECHA)
+
+<i class="fas fa-arrow-left"></i>  .......  ( FLECHA IZQUIERDA)
+
+<i class="far fa-plus-square"></i>  .......  (ICONO PLUS +)
+
+
+
+COLORES
+:::::::::::::::::
+
+#60cd96  ........ verde
+#69d2e7  ........ azul
+#f98f6f  ........ melon
+#9d87c3  ........ morado
+
+
+TIPOGRAFIAS
+:::::::::::::::::
+
+<link href="https://fonts.googleapis.com/css?family=Abel|Oswald&display=swap" rel="stylesheet">
+
+font-family: 'Oswald', sans-serif;
+font-family: 'Abel', sans-serif;
+
+
+
